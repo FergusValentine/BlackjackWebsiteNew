@@ -1,0 +1,14 @@
+{% include 'base.html' %}
+
+{% block content %}
+
+    <h1>Register</h1>
+
+    <form method="POST">
+        {% csrf_token %}
+        <div>
+            {{ form.as_p }}
+            <input type="submit" value="Register">
+        </div>
+    </form>
+{% endblock %}
